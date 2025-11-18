@@ -27,6 +27,7 @@
             <span class="circle-animated blue"></span>
             <span class="circle-animated blue-middle"></span>
             <span class="ring"></span>
+            <span class="ring-rigth"></span>
         </div>
         <div class="card">
             <!-- LOGIN HEADER -->
@@ -172,19 +173,18 @@
     tabs.forEach(tab => {
         tab.addEventListener("click", () => {
 
-            // Remove active class from tabs
+           
             tabs.forEach(t => t.classList.remove("card__tab--active"));
             tab.classList.add("card__tab--active");
 
-            // Hide both headers
+           
             headers.login.classList.remove("card__section--active");
             headers.signup.classList.remove("card__section--active");
 
-            // Hide both forms
+           
             forms.login.classList.remove("card__section--active");
             forms.signup.classList.remove("card__section--active");
 
-            // Show only the selected header + form
             headers[tab.dataset.target].classList.add("card__section--active");
             forms[tab.dataset.target].classList.add("card__section--active");
 
