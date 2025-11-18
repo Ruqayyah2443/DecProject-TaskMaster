@@ -1,0 +1,50 @@
+<!-- <div class="card__tabs">
+    <button class="card__tab card__tab--active" data-target="login">Login</button>
+    <button class="card__tab" data-target="signup">Sign Up</button>
+  </div>
+  
+  <script>
+    const tabs = document.querySelectorAll(".card__tab");
+    const forms = document.querySelectorAll(".card__form");
+  
+    tabs.forEach(tab => {
+        tab.addEventListener("click", () => {
+            tabs.forEach(t => t.classList.remove("card__tab--active"));
+            tab.classList.add("card__tab--active");
+  
+            forms.forEach(f => f.classList.remove("card__form--active"));
+            document.getElementById(tab.dataset.target)
+                    .classList.add("card__form--active");
+        });
+    });
+  </script> -->
+
+  <div class="card__tabs">
+    <button class="card__tab card__tab--active" data-target="login">
+      {{loginLabel}}
+    </button>
+    
+    <button class="card__tab" data-target="signup">
+      {{signupLabel}}
+    </button>
+</div>
+
+
+
+<script>
+  document.addEventListener("click", (e) => {
+    if (e.target.classList.contains("card__tab")) {
+
+        const tabs = document.querySelectorAll(".card__tab");
+        const forms = document.querySelectorAll(".card__form");
+
+        tabs.forEach(t => t.classList.remove("card__tab--active"));
+        e.target.classList.add("card__tab--active");
+
+        forms.forEach(f => f.classList.remove("card__form--active"));
+        document.getElementById(e.target.dataset.target)
+            .classList.add("card__form--active");
+    }
+});
+
+</script>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/assets/CSS/global.css">
+    <title>Login Page</title>
+</head>
+<body>
+    <div class="login-page">
+        <!-- <div class="floating-elements">
+            <span class="circle-animated orange"></span>
+            <img src="/assets/images/login-signup/bg-arrow.svg" class="arrow-animated upper-right" alt="arrow">
+            <img src="/assets/images/login-signup/bg-arrowTran.svg " class="arrow-animated middle-right" alt="arrow">
+            <span class="circle-animated blue"></span>
+            <span class="circle-animated blue-middle"></span>
+        </div> -->
+        <div data-import="/component/auth/floatingBg.html"></div>
+        
+        
+        
+        <div class="card">
+            
+            <!-- Card Header Component -->
+            <div data-import="/component/auth/cardHeader.html"
+            data-title="Welcome Back!"
+            data-subtitle="Enter your details to access your account"></div>
+
+            <div class="card__lower">
+                
+                <div data-import="/component/auth/tabs.html"
+                    data-login-label="Login"
+                    data-signup-label="Sign Up">
+                </div>
+                
+                <form action="" class="card__form card__form--active" id="login">
+
+                    <div data-import="/component/auth/InputField.html"
+                        data-label="Email Address"
+                        data-icon="/assets/images/login-signup/envelop.svg"
+                        data-type="email"
+                        data-placeholder="example@mail.com">
+                    </div>
+    
+                    <div data-import="/component/auth/InputField.html"
+                        data-label="Password"
+                        data-icon="/assets/images/login-signup/lock.svg"
+                        data-type="password"
+                        data-placeholder="••••••••">
+                    </div>
+                   
+                </form>
+    
+                <div data-import="/components/auth/CardActions.html"
+                    data-help-icon="/assets/images/login-signup/question.svg"
+                    data-help-text="Help?"
+                    data-action-text="Create Account">
+                </div>
+            </div>
+        </div>
+
+    </div>
+    
+    <script src="/assets/JS/componentsLogin.js"></script>
+
+    
+</body>
+</html>
