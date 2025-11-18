@@ -76,8 +76,8 @@ body {
 /* Arrow animation */
 .arrow-animated.upper-right {
     position: absolute;
-    top: 20%; 
-    right: 40%;
+    top: 15%; 
+    left: 65%;
     /* transform: translateX(-50%); */
     animation: arrowBounce 1.8s ease-in-out infinite;
 }
@@ -224,11 +224,12 @@ body {
     right: 150px;
     /* border: 3px solid red;  */
 }
-.card__logo img{
+.card__logo svg{
     /* color: var(--bg-color-login); */
     color: #FFFFFF;
     width: 40px;
     height: 40px;
+    stroke: white;
     
 }
 
