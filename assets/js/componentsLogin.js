@@ -30,16 +30,16 @@ for (let element of componentElements) {
     });
 }
 
-function loadComponentScripts(element) {
-  const scripts = element.querySelectorAll("script");
+// function loadComponentScripts(element) {
+//   const scripts = element.querySelectorAll("script");
 
-  for (let oldScript of scripts) {
-    const newScript = document.createElement("script");
+//   for (let oldScript of scripts) {
+//     const newScript = document.createElement("script");
 
-    if (oldScript.src) newScript.src = oldScript.src;
-    else newScript.textContent = oldScript.textContent;
+//     if (oldScript.src) newScript.src = oldScript.src;
+//     else newScript.textContent = oldScript.textContent;
 
-    oldScript.remove();
-    document.body.appendChild(newScript);
-  }
-}
+//     oldScript.remove();
+//     document.body.appendChild(newScript);
+//   }
+// }

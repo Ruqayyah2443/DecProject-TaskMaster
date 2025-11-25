@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="dashboard.css">
+    <link rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/modern-normalize@3.0.1/modern-normalize.css" />
+    <title>Dashboard</title>
+</head>
+<body>
+    <main class="main">
+        <div class="header">
+            <h1>Good afternoon, Adebanjo Ruqayyah!</h1>
+            <p>Here's what's happening with your productivity today</p>
+        </div>
+
+        <section class="cards-dashboard">
+            <div class="cards">
+                <div class="card__header">
+                    <div class="card__header--text">
+                        <h3>Active Tasks</h3>
+                    </div>
+                    <div class="card__header--icon" id="card-blue">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344"></path>
+                            <path d="m9 11 3 3L22 4"></path>
+                        </svg>
+                    </div>
+                </div>
+                <div class="card__figure">
+                    <span class="card__figure--dollar">0</span>
+                    <p class="card__fugure--status">0 completed</p>
+                </div>
+            </div>
+
+            <div class="cards">
+                <div class="card__header">
+                    <div class="card__header--text">
+                        <h3>Active Tasks</h3>
+                    </div>
+                    <div class="card__header--icon" id="icon-two">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="12" x2="12" y1="2" y2="22"/>
+                        <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                    </svg>
+
+                    </div>
+                </div>
+                <div class="card__figure">
+                    <span class="card__figure--dollar">0</span>
+                    <p class="card__fugure--status">0 completed</p>
+                </div>
+            </div>
+
+            <div class="cards">
+                <div class="card__header">
+                    <div class="card__header--text">
+                        <h3>Active Tasks</h3>
+                    </div>
+                    <div class="card__header--icon" id="icon-three">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/>
+                        <path d="M14 2v5a1 1 0 0 0 1 1h5"/>
+                        <path d="M10 9H8"/>
+                        <path d="M16 13H8"/>
+                        <path d="M16 17H8"/>
+                    </svg>
+
+                    </div>
+                </div>
+                <div class="card__figure">
+                    <span class="card__figure--dollar">0</span>
+                    <p class="card__fugure--status">0 completed</p>
+                </div>
+            </div>
+
+            <div class="cards">
+                <div class="card__header">
+                    <div class="card__header--text">
+                        <h3>Active Tasks</h3>
+                    </div>
+                    <div class="card__header--icon" id="icon-four">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" fill="none">
+                        <path d="M16 7h6v6"/>
+                        <path d="m22 7-8.5 8.5-5-5L2 17"/>
+                    </svg>
+
+                    </div>
+                </div>
+                <div class="card__figure">
+                    <span class="card__figure--dollar">0</span>
+                    <p class="card__fugure--status">0 completed</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="recent-cards">
+            <div class="recent__cards recent-tasks">
+                <h3>Recent Tasks</h3>
+                <div class="empty">
+                    <svg class="mark-svg1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke="#D1D5DC" fill="none">
+                        <path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344"/>
+                        <path d="m9 11 3 3L22 4"/>
+                    </svg>
+
+                    <p>No tasks yet</p>
+                </div>
+            </div>
+
+            <div class="recent-cards quick-actions">
+                <div class="quick-actions--infor">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" fill="none">
+                    <path d="M16 7h6v6"/>
+                    <path d="m22 7-8.5 8.5-5-5L2 17"/>
+                    </svg>
+                    <h3>Quick Actions</h3>
+                </div>
+
+                <div class="action-btns">
+                    <div class="action-btn--wrapper">
+                        
+                        <button class="action-btn">
+                            
+                            <div class="action-btn--icon" id="mark">
+                                <svg class="mark-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" fill="none">
+                                <path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344"/>
+                                <path d="m9 11 3 3L22 4"/>
+                                </svg>
+                            </div>
+                            <div class="action-left">
+                                <p class="medium-font"> Create New Task</p>
+                                <p class="small-font">Add a task to your list</p>
+                            </div>
+                        </button>
+                    </div>
+
+                    <div class="action-btn--wrapper">
+                        
+                        <button class="action-btn">
+                            
+                            <div class="action-btn--icon" id="dollar">
+                                <svg class="dollar-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" fill="none">
+                                <line x1="12" x2="12" y1="2" y2="22"/>
+                                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                                </svg>
+                            </div>
+                            <div class="action-left">
+                                <p class="medium-font"> Create New Task</p>
+                                <p class="small-font">Add a task to your list</p>
+                            </div>
+                        </button>
+                    </div>
+
+                    <div class="action-btn--wrapper">
+                        
+                        <button class="action-btn">
+                            
+                            <div class="action-btn--icon" id="note">
+                                <svg class="note-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" fill="none">
+                                <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/>  
+                                <path d="M14 2v5a1 1 0 0 0 1 1h5"/>
+                                <path d="M10 9H8"/>
+                                <path d="M16 13H8"/>
+                                <path d="M16 17H8"/>
+                                </svg>
+                            </div>
+                            <div class="action-left">
+                                <p class="medium-font"> Create New Task</p>
+                                <p class="small-font">Add a task to your list</p>
+                            </div>
+                        </button>
+                    </div>
+
+                    <!-- <div class="action-btn--wrapper">
+                        <div class="action-btn--icon">
+                            <svg class="dollar-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" fill="none">
+                            <line x1="12" x2="12" y1="2" y2="22"/>
+                            <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                            </svg>
+                        </div>
+
+                        
+                        <button class="action-btn">Track Expense</button>
+                    </div> -->
+
+                    <!-- <div class="action-btn--wrapper">
+                        <div class="action-btn--icon">
+                            <svg class="note-svg" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" stroke="currentColor" fill="none">
+                            <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/>
+                            <path d="M14 2v5a1 1 0 0 0 1 1h5"/>
+                            <path d="M10 9H8"/>
+                            <path d="M16 13H8"/>
+                            <path d="M16 17H8"/>
+                            </svg>
+                        </div>
+                        <button class="action-btn">Write Note</button>
+                    </div> -->
+                    
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+</body>
+</html>

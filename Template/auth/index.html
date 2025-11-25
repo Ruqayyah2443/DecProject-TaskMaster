@@ -32,7 +32,7 @@
         <div class="card">
             <!-- LOGIN HEADER -->
 
-            <div class="card__welcome header-login card__section--active">
+            <div class="card__welcome active" id="header-login">
                 <div class="card__logo">
                     <div class="card__logo-box">
                        
@@ -52,10 +52,13 @@
             </div>
 
             <!-- SIGNUP HEADER -->
-            <div class="card__welcome header-signup">
+            <div class="card__welcome" id="header-signup">
                 <div class="card__logo">
                     <div class="card__logo-box">
-                        <img src="/assets/images/login-signup/login-mark.svg" alt="">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" n stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344"></path>
+                        <path d="m9 11 3 3L22 4"></path>
+                        </svg>
                     </div>
                     <span class="card__dot"></span>
                 </div>
@@ -67,13 +70,13 @@
     
             <div class="card__lower">
                 <div class="card__tabs">
-                    <button class="card__tab card__tab--active" data-target="login">Login</button>
-                    <button class="card__tab" data-target="signup">Sign Up</button>
+                    <button class="card__tab card__tab--active">Login</button>
+                    <button class="card__tab">Sign Up</button>
                    
                 </div>
 
                 <!-- LOGIN FORM -->
-                <form action="" class="card__form card__section--active" id="login">
+                <form action="" class="card__form  active " id="login">
     
                     <label>Email Address*</label>
                     <div class="card__input">
@@ -82,14 +85,18 @@
                         <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                         </svg>
                         </span>
-                        <input type="email" placeholder="example@mail.com">
+                        <input type="email" id="login-email" placeholder="example@mail.com">
                     </div>
     
                     <label>Password*</label>
                     <div class="card__password">
                         <div class="card__input">
-                            <span class="card__icon"><i class="fa-light fa-lock"></i></span>
-                            <input type="password" placeholder="••••••">
+                            <span class="card__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                            <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
+                            <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                            </svg>
+                            </span>
+                            <input type="password" id="login-password" placeholder="••••••">
                         </div>
                         <p class="card__password-text">Password must be at least 6 characters long</p>
                     </div>
@@ -97,7 +104,7 @@
                 </form>
 
                 <!-- SIGNUP FORM -->
-                <form class="card__form" id="signup">
+                <form class="card__form " id="signup">
                     <label>Full Name*</label>
                     <div class="card__input">
                         <span class="card__icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -105,7 +112,7 @@
                         <circle cx="12" cy="7" r="4"></circle>
                         </svg>
                         </span>
-                        <input type="text" placeholder="John Doe">
+                        <input type="text" id="signup-name" placeholder="John Doe">
                     </div>
 
                     <label>Email*</label>
@@ -116,7 +123,7 @@
                         <rect x="2" y="4" width="20" height="16" rx="2"></rect>
                         </svg>
                         </span>
-                        <input type="email" placeholder="example@mail.com">
+                        <input type="email" id="signup-email" placeholder="example@mail.com">
                 
                     </div>
 
@@ -126,24 +133,35 @@
                         <rect width="18" height="11" x="3" y="11" rx="2" ry="2"></rect>
                         <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
                         </svg>
-
                         </span>
-                        <input type="password" placeholder="Create password">
+                        <input type="password" id="signup-password" placeholder="Create password">
                         
                     </div>
                     <p class="card__password-text">Password must be at least 6 characters long</p>
                 </form>
 
-    
-                <div class="card__actions">
+                
+                <div class="card__actions active" id="actions-login">
     
                     <div class="card__help">
                         
                         <button class="card__help-btn"><span ><img src="/assets/images/login-signup/question.svg" alt=""></span> Help?</button>
                     </div>
                     
-                    <button class="card__create-btn">Create Account</button>
+                    <button class="card__login-btn" id="login-btn">Next Step</button>
                 </div>
+    
+                <div class="card__actions " id="actions-signup">
+    
+                    <div class="card__help">
+                        
+                        <button class="card__help-btn"><span ><img src="/assets/images/login-signup/question.svg" alt=""></span> Help?</button>
+                    </div>
+                    
+                    <button class="card__create-btn" id="signup-btn">Create Account</button>
+                </div>
+
+                
 
                 <div class="card__terms">
                 <p>By continuing, you agree to our <span>Terms of Service</span> & <span>Privacy Policy</span></p>
@@ -160,41 +178,7 @@
     </div>
     
 
-
-   <script>
-    const tabs = document.querySelectorAll(".card__tab");
-
-    const headers = {
-        login: document.querySelector(".header-login"),
-        signup: document.querySelector(".header-signup")
-    };
-
-    const forms = {
-        login: document.getElementById("login"),
-        signup: document.getElementById("signup")
-    };
-
-    tabs.forEach(tab => {
-        tab.addEventListener("click", () => {
-
-           
-            tabs.forEach(t => t.classList.remove("card__tab--active"));
-            tab.classList.add("card__tab--active");
-
-           
-            headers.login.classList.remove("card__section--active");
-            headers.signup.classList.remove("card__section--active");
-
-           
-            forms.login.classList.remove("card__section--active");
-            forms.signup.classList.remove("card__section--active");
-
-            headers[tab.dataset.target].classList.add("card__section--active");
-            forms[tab.dataset.target].classList.add("card__section--active");
-
-        });
-    });
-</script>
+    <script src="/Template/auth/auth.js"></script>
 
 </body>
 </html>

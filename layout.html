@@ -10,13 +10,16 @@
 </head>
 <body>
     <section class="root">
-        <nav class="root__navbar">
+        <nav class="root__navbar" data-import="./Template/side-bar/side-nav.html">
 
         </nav>
 
-        <main class="root__main">
-
+        <main class="root__main" id="pageContainer">
+            <div data-import="./Template/Dashboard/dashboard.html"></div>
         </main>
+
+        
+        <script src="/assets/js/main.js"></script>
     </section>
 </body>
 </html>

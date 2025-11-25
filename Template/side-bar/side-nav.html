@@ -1,0 +1,36 @@
+
+
+  <ul class="sidebar">
+    <li data-page="./Template/Dashboard/dashboard.html">Dashboard</li>
+    <li data-page="./Template/tasks/tasks.html">Tasks</li>
+    <li data-page="./Template/Community/community.html">Notes</li>
+    <li data-page="./Template/Expenses/expenses.html">Expenses</li>
+    <li data-page="./Template/Notes/note.html">Expenses</li>
+    <li data-page="./Template/Settings/settings.html">Expenses</li>
+</ul>
+<p>i am in the side bar</p>
+
+
+<script>
+// const links = document.querySelectorAll(".sidebar li");
+// const container = document.getElementById("pageContainer");
+
+// links.forEach(link => {
+//   link.addEventListener("click", () => {
+//     const page = link.getAttribute("data-page");
+//     container.innerHTML = `<div data-import="${page}"></div>`;
+//     renderComponents(document.querySelectorAll("[data-import]"));
+//   });
+// });
+
+document.addEventListener("click", function (e) {
+    if (e.target.matches(".sidebar li")) {
+        const page = e.target.getAttribute("data-page");
+
+        const container = document.getElementById("pageContainer");
+        container.innerHTML = `<div data-import="${page}"></div>`;
+
+        renderComponents(document.querySelectorAll("[data-import]"));
+    }
+});
+</script>
