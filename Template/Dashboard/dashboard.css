@@ -10,12 +10,6 @@ body {
     font-family: ui-sans-serif, system-ui, sans-serif;
 }
 
-
-
-
-
-
-
 .main {
     padding: 30px;
     /* overflow-y: auto; */
@@ -34,10 +28,6 @@ body {
 
 .cards-dashboard{
     margin-top: 1.25rem;
-    /* display: flex;
-    gap: 10px;
-    justify-content: center;
-    align-items: center; */
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 1.57rem;
@@ -119,15 +109,13 @@ body {
     display: block;
 }
 
-.recent-cards{
+.recent-cards{ 
     margin-top: 30px;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr; 
     gap: 22px;
-    /* gap: 25px;
-    display: flex;
-    justify-content: center;
-    align-items: center; */
+    align-items: stretch; 
+    
 }
 
 .recent-tasks,
@@ -147,28 +135,33 @@ body {
     justify-content: center; */
 }
 
+.recent-tasks h3 {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
 .empty{
     flex-grow: 1;
     display: flex;
     flex-direction: column;
     align-items: center;              
     justify-content: center;
-    margin-top: 10px; 
+    /* margin-top: 10px;  */
+    gap: 8px;
 }
 
 .mark-svg1{
-    width: 50px;
-    height: 50px;
-    stroke-width: 2.5;
-    margin-bottom: 8px;
+    width: 45px;
+    height: 45px;
+    stroke-width: 2;
+    /* margin-bottom: 8px; */
 
 }
-.empty svg {
-    /* margin-bot11tom: 8px; */
-}
+
 
 .empty p {
     color: var(--text-muted);
+    margin: 0;
 }
 
 .quick-actions {
