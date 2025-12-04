@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="/assets/CSS/global.css">
+    <link rel="stylesheet" href="/Template/tasks/task.css">
+    <link rel="stylesheet" href="/component/blueIcon/blueIcon.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <app-button >
+        
+        <svg slot="button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16" ><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+        <p slot="button-name"> name</p>
+        
+    </app-button>
+    <app-button class="green">
+        <svg slot="button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="16" height="16"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+        <p slot="button-name"> name</p>
+        
+    </app-button>
+    <div class="general__box">
+        <div class="header_task">
+            <div data-import="/component/blueIcon/blueIcon.html"></div> 
+            <div class="hearder__infor">
+                <h4 class="infor__title">Task Management</h4>
+                <p class="infor__subtitle">Manage and track your tasks</p>
+            </div>  
+                
+        </div>
+
+        <div class="content">
+                <div class="content__options">
+                    <div class="options__pill"></div>
+                    <app-button class="options__btn tab--active">
+                        <svg slot="button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+
+                        <p slot="button-name" class="option__text">My Tasks</p>
+                    </app-button>
+                    <app-button class="options__btn">
+                        <svg slot="button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+
+                        <p slot="button-name" class="option__text">AI Summary</p>
+                    </app-button>
+                </div>
+                <div class="task__details">
+                    <div class="value__wrapper">
+                        <div class="value__item">
+                            <span class="value">0</span>
+                            <p class="value__text">Active tasks</p>
+                        </div>
+
+                        <div class="border"></div>
+
+                        <div class="vaue__item">
+                            <span class="value value_green">0</span>
+                            <p class="value__text">Completed</p>
+                        </div>
+                    </div>
+                        
+                    <div class="add-task" id="open-modal-btn">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                        <span>Add Task</span>
+                        
+                    </div>
+                    <div class="modal-overlay">
+                            <div class="modal">
+                                <button class="close-btn">&times;</button>
+                                <div class="modal__header">
+                                    <div class="header__text">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg>
+
+                                        <h2>Create New Task</h2>
+                                    </div>
+                                    
+                                   <p>Add a new task to your productivity list</p>
+                                </div>
+
+                                <div class="modal__form">
+                                    <label>Title</label>
+                                    <div class="form__title">
+                                        <input type="text" 
+                                        placeholder="Enter task title"> 
+                                        <div class="modal__form--svg">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11.017 2.814a1 1 0 0 1 1.966 0l1.051 5.558a2 2 0 0 0 1.594 1.594l5.558 1.051a1 1 0 0 1 0 1.966l-5.558 1.051a2 2 0 0 0-1.594 1.594l-1.051 5.558a1 1 0 0 1-1.966 0l-1.051-5.558a2 2 0 0 0-1.594-1.594l-5.558-1.051a1 1 0 0 1 0-1.966l5.558-1.051a2 2 0 0 0 1.594-1.594z"/><path d="M20 2v4"/><path d="M22 4h-4"/><circle cx="4" cy="20" r="2"/></svg>
+
+                                        </div> 
+                                        
+
+                                    </div>
+                                    <label>Description</label>
+                                    <textarea placeholder="Add task details..."></textarea>
+                                    
+                                    <div class="form__row">
+                                        <div class="col">
+                                            <label>Priority</label>
+                                            <select>
+                                                <option>Low</option>
+                                                <option selected>Medium</option>
+                                                <option>High</option>
+                                            </select>
+                                        </div>
+
+                                        <div class="col">
+                                            <label>Due Date</label>
+                                            <input type="date">
+                                        </div>
+                                    </div>
+
+                                     <div class="form__actions">
+                                        <button type="button" class="cancel-btn">Cancel</button>
+                                        <button type="submit" class="create-btn">Create Task</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                </div>
+                
+                <div class="task__empty">
+                    <div class="empty-ring"></div>
+                    <p class="task__none">No tasks yet</p>
+                    <p class="task__description">Click "Add Task" to create your first task</p>
+                </div>
+                
+        </div>
+    </div>
+
+    <script>
+        const tabs = document.querySelectorAll(".options__btn");
+        const pill = document.querySelector(".options__pill");
+        const openModal = document.getElementById("open-modal-btn")
+        const modalOverlay = document.querySelector(".modal-overlay")
+        const modalBox = document.querySelector(".modal")
+        const closeBtn = document.querySelector(".close-btn"); const cancelBtn = document.querySelector(".cancel-btn");
+
+        tabs.forEach((tab, index) => {
+            tab.addEventListener("click", () => {
+                // remove active class
+                tabs.forEach(t => t.classList.remove("tab--active"));
+                tab.classList.add("tab--active");
+
+                // move the pill
+                pill.style.left = `${6 + index * (pill.offsetWidth + 8)}px`;
+            });
+        });
+
+        function show (){
+            modalOverlay.classList.add("show");
+            document.body.classList.add("no-scroll");
+        }
+        openModal.addEventListener("click", show);
+
+        function close () {
+            modalOverlay.classList.remove("show");
+            document.body.classList.remove("no-scroll")
+        }
+
+        closeBtn.addEventListener("click", close)
+
+        cancelBtn.addEventListener("click", close)
+
+
+        modalOverlay.addEventListener("click", (e)=>{
+            if(!modalBox.contains(e.target)){
+             close();
+            }
+        })
+
+       
+    </script>
+    <script src="/assets/js/main.js" type="module"></script>
+    <script src="/component/blueIcon/blueIcon.js" type="module"></script>
+
+
+
+</body>
+</html>

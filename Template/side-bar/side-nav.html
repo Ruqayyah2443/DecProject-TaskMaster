@@ -1,36 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/normalize.css/normalize.css">
+
+    <link rel="stylesheet" href="./side-bar.css">
+    <title>Document</title>
+</head>
+<body>
+
+    <aside class="sidebar-container">
+        <div class="sidebar__header">
+            <div class="sidebar__header--logo">
+                <div class="sidebar__logo-box">  
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344"></path>
+                    <path d="m9 11 3 3L22 4"></path>
+                    </svg>
+                </div>
+                <span class="sidebar__title">TaskMaster</span>
+            </div>
+        </div>
+       <hr class="divider">
+
+        <div class="sidebar__profile">
+            <div class="profile__avater">A</div>
+            <div class="profile__info">
+                <h4>Adebanjo Ruqayyah</h4>
+                <p>ruqayyahadebanjo22@gmail.com</p>
+            </div>
+        </div>
+        <hr class="divider">
+
+        <ul class="sidebar__link">
+            <li data-page="./Template/Dashboard/dashboard.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <rect width="7" height="9" x="3" y="3" rx="1"/>
+                <rect width="7" height="5" x="14" y="3" rx="1"/>
+                <rect width="7" height="9" x="14" y="12" rx="1"/>
+                <rect width="7" height="5" x="3" y="16" rx="1"/>
+                </svg><span>Dashboard</span>
+
+            </li>
+
+            <li data-page="./Template/tasks/tasks.html">   
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M21 10.656V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h12.344"/>
+                <path d="m9 11 3 3L22 4"/>
+                </svg><span>Tasks</span>
+            </li>
+            <li data-page="./Template/Community/community.html">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users-icon lucide-users"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><path d="M16 3.128a4 4 0 0 1 0 7.744"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></svg><span>Commnity</span>
+            </li>
+            <li data-page="./Template/Expenses/expenses.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <line x1="12" x2="12" y1="2" y2="22"/>
+                <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+                <span>Expenses</span>
+
+            </li>
+            <li data-page="./Template/Notes/note.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/>
+                <path d="M14 2v5a1 1 0 0 0 1 1h5"/>
+                <path d="M10 9H8"/>
+                <path d="M16 13H8"/>
+                <path d="M16 17H8"/>
+                </svg>
+                <span>Notes</span>
+            
+            </li>
+            <li data-page="./Template/Settings/settings.html">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor">
+                <path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915"/>
+                <circle cx="12" cy="12" r="3"/>
+                </svg>
+                <span>Settings</span>
+            </li>
+        </ul>
+        <hr class="divider">
+        <div class="sidebar-logout">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-log-out-icon lucide-log-out"><path d="m16 17 5-5-5-5"/><path d="M21 12H9"/><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/></svg>
+            <span>Logout</span>
+        </div>
+    </aside>
+    
+    
 
 
-  <ul class="sidebar">
-    <li data-page="./Template/Dashboard/dashboard.html">Dashboard</li>
-    <li data-page="./Template/tasks/tasks.html">Tasks</li>
-    <li data-page="./Template/Community/community.html">Notes</li>
-    <li data-page="./Template/Expenses/expenses.html">Expenses</li>
-    <li data-page="./Template/Notes/note.html">Expenses</li>
-    <li data-page="./Template/Settings/settings.html">Expenses</li>
-</ul>
-<p>i am in the side bar</p>
 
+    <script>
+        function connectSidebar() {
+            const links = document.querySelectorAll(".sidebar__link li");
+            const pageContainer = document.getElementById("pageContainer");
+            if (!pageContainer) return;
 
-<script>
-// const links = document.querySelectorAll(".sidebar li");
-// const container = document.getElementById("pageContainer");
+            links.forEach(link => {
+                link.addEventListener("click", () => {
 
-// links.forEach(link => {
-//   link.addEventListener("click", () => {
-//     const page = link.getAttribute("data-page");
-//     container.innerHTML = `<div data-import="${page}"></div>`;
-//     renderComponents(document.querySelectorAll("[data-import]"));
-//   });
-// });
+                    links.forEach(item => item.classList.remove("active"));
 
-document.addEventListener("click", function (e) {
-    if (e.target.matches(".sidebar li")) {
-        const page = e.target.getAttribute("data-page");
+                    link.classList.add("active");
 
-        const container = document.getElementById("pageContainer");
-        container.innerHTML = `<div data-import="${page}"></div>`;
+                    const page = link.getAttribute("data-page");
+                    pageContainer.innerHTML = `<div data-import="${page}"></div>`;
+                    renderComponents(document.querySelectorAll("[data-import]"));
+                });
+            });
+        }
+        connectSidebar();
 
-        renderComponents(document.querySelectorAll("[data-import]"));
-    }
-});
-</script>
+        const logOut = document.querySelector(".sidebar-logout")
+
+        if (!logOut) {
+            console.error("Logout element not found. Check your .sidebar-logout selector.");
+            return;
+        }
+
+        console.log("Logout element found:", logOut);
+
+        
+        logOut.addEventListener("click", ()=>{
+            localStorage.removeItem("username");
+            localStorage.removeItem("email");
+            localStorage.removeItem("password");
+            // localStorage.removeItem("token");
+            // localStorage.removeItem("isLoggedIn");
+            window.location.href = "./Template/auth/index.html"
+        })
+    </script>
+
+</body>
+</html>
+
+  

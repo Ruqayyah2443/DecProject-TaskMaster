@@ -1,16 +1,30 @@
 
 const tabs = document.querySelectorAll(".card__tab")
 
-        const headerLogin = document.getElementById("header-login")
-        const headerSignup = document.getElementById("header-signup")
+const headerLogin = document.getElementById("header-login")
+const headerSignup = document.getElementById("header-signup")
 
-        const loginForm = document.getElementById("login")
-        const signupForm = document.getElementById("signup")
+const loginForm = document.getElementById("login")
+const signupForm = document.getElementById("signup")
 
-        const loginAction = document.getElementById("actions-login")
-        const signupAction = document.getElementById("actions-signup")
+const loginAction = document.getElementById("actions-login")
+const signupAction = document.getElementById("actions-signup")
 
-        tabs.forEach(function(tab){
+    // const tabs = document.querySelectorAll(".options__btn");
+const pill = document.querySelector(".options__pill");
+
+ tabs.forEach((tab, index) => {
+            tab.addEventListener("click", () => {
+                // remove active class
+                tabs.forEach(t => t.classList.remove("tab--active"));
+                tab.classList.add("tab--active");
+
+                // move the pill
+                pill.style.left = `${6 + index * (pill.offsetWidth + 8)}px`;
+            });
+        });
+
+    tabs.forEach(function(tab){
             tab.addEventListener("click", function(){
                 if(tab.textContent === "Login"){
                     console.log(tab.textContent)
@@ -55,46 +69,18 @@ const tabs = document.querySelectorAll(".card__tab")
         let passwordCorrect = false;
         let userCorrect = false
         loginBtn.addEventListener("click", function(){
-            window.location.href = "../../layout.html"
-            // email = loginEmail.value.trim()
-            // password = loginPassword.value.trim()
-            // emailCorrect = emailPattern.test(email)
-            // passwordCorrect = passwordPattern.test(password)
-            // window.location.href = "layout.html"
+            email = loginEmail.value.trim()
+            password = loginPassword.value.trim()
+            // userCorrect = namePattern.test.trim()
+            emailCorrect = emailPattern.test(email)
+            passwordCorrect = passwordPattern.test(password)
 
-            // if(emailCorrect && passwordCorrect){
-                
-            //     fetch ('https://nvmtqisivhyqyknxitmq.supabase.co/auth/v1/token?grant_type=password',{
-            //         method: 'POST',
-            //         headers: { 
-            //             'Content-Type': 'application/json; charset=UTF-8',
-                        
-            //         },
-            //         body: JSON.stringify({
-            //             email: email,
-            //             password: password,    
-            //         }) 
-            //     })
-            //     .then(respo => {
-            //         if (!respo.ok){
-            //         throw new Error( `HTTP error! Status: ${respo.status}`)
-            //         }
-            //         return respo.json()
-            //     })
-            //     .then(respoResult => {
-            //         // console.log(respoResult)
-            //         // window.location.href = "layout.html"
-            //         })
-            //     .catch(respoErr => {
-            //             console.error(respoErr)
-                    
-            //     })
-          
-                
+            if(emailCorrect && passwordCorrect){
+                window.location.href = "../../layout.html"
 
-            // }else{
-            //     console.log("submission not sucessful")
-            // }
+            }else{
+                console.log("submission not sucessful")
+            }
         })
 
         signupBtn.addEventListener("click", function(){
@@ -106,35 +92,8 @@ const tabs = document.querySelectorAll(".card__tab")
             passwordCorrect = passwordPattern.test(password)
             console.log(password, email, userName)
 
-            if(userCorrect && emailCorrect && passwordCorrect){
-                
-                fetch ('https://nvmtqisivhyqyknxitmq.supabase.co/functions/v1/make-server-789385fc/signup',{
-                    method: 'POST',
-                    headers: { 
-                        'Content-type': 'application/json; charset=UTF-8',
-                        'apikey': '<YOUR-ANON-KEY>', 
-                    },
-                    body: JSON.stringify({
-                        name: userName,
-                        email: email,
-                        password: password,    
-                    }) 
-                })
-                .then(response => {
-                    if (!response.ok){
-                    throw new Error( `HTTP error status: ${response.status}`)
-                    }
-                    return response.json()
-                })
-                .then(responseResult => {
-                    console.log(responseResult)
-                    console.log("Submit sucessful")
-                })
-                .catch(respoError => {
-                    console.error(respoError)
-
-                })
-                
+            if(userCorrect && emailCorrect && passwordCorrect){ 
+                window.location.href = "../../layout.html"
             }else{
                 console.log("submission not sucessful")
             }
