@@ -1,0 +1,52 @@
+
+    <link rel="stylesheet" href="/Template/tasks/task.css">
+
+    
+
+    <div class="content" id="content-box">
+        <div class="content__options">
+            <div class="options__pill"></div>
+                <app-button class="options__btn tab--active" data-page="tasks.html">
+                    <svg slot="button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+
+                    <p slot="button-name" class="option__text">My Tasks</p>
+                </app-button>
+                <app-button class="options__btn" data-page="taskAi.html">
+                    <svg slot="button-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg>
+
+                    <p slot="button-name" class="option__text">AI Summary</p>
+                </app-button>
+        </div>
+        <div class="task__details">
+                <div class="value__wrapper">
+                    <div class="value__item">
+                        <span class="value">0</span>
+                        <p class="value__text">Active tasks</p>
+                    </div>
+
+                    <div class="border"></div>
+
+                    <div class="vaue__item">
+                        <span class="value value_green">0</span>
+                        <p class="value__text">Completed</p>
+                    </div>
+                </div>
+                        
+                <div class="add-task" id="open-modal-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5v14"/></svg>
+                        <span>Add Task</span>
+                        
+                </div>
+                    
+
+            </div>    
+                
+            <div class="task__empty">
+                <div class="empty-ring"></div>
+                <p class="task__none">No tasks yet</p>
+                <p class="task__description">Click "Add Task" to create your first task</p>
+            </div>
+                
+    </div>
+
+    <script src="tasks.js"></script>
